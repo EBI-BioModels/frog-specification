@@ -130,7 +130,7 @@ The primary purposes of the file include the following:
 \item describing the software that was used to generate the report.
 \end{itemize}
 
-The expected properties and sub-properties of the JSON object are listed in \cref{tab:metadata}. The fields labeled `required' must be present in a FROG report. The fields labeled as `optional' should be present, and the software should implement generation and testing of these fields, but the report is valid even with the models missing.
+The expected properties and sub-properties of the JSON object are listed in \cref{tab:metadata}. The fields labeled `required' must be present in a FROG report. The fields labeled as `optional' should be present, and the software should implement generation and testing of these fields, but the report is valid even with these fields missing.
 
 The JSON Schema that may be used to validate the JSON metadata format is available from the specification repository\footnote{\url{\frogrepobase/schema/frog-metadata-v1.json}}.
 
@@ -225,7 +225,7 @@ Column & Format & Value \\
 \midrule
 \verb|model|
  & text
- & base name of the file, matching \verb|model.filename| in the metadata file
+ & base name of the file, matching \verb|model_filename| in the metadata file
  \\
 \verb|objective|
  & text
@@ -261,7 +261,7 @@ Column & Format & Value \\
 \midrule
 \verb|model|
  & text
- & base name of the file, matching \verb|model.filename| in the metadata file
+ & base name of the file, matching \verb|model_filename| in the metadata file
  \\
 \verb|objective|
  & text
@@ -310,7 +310,7 @@ Infeasibility of individual subproblems as reported by the solver must still be 
 \subsection{Gene deletion report file}
 \label{sec:genes}
 
-For each objective described by the model file and for each reaction, the gene deletion report contains an entry describing the achievable objective value if the given gene is deleted (i.e., `knocked out'). The required columns and the format and semantics of the entries are specified in~\cref{tab:genefields}.
+For each objective described by the model file and for each gene, the gene deletion report contains an entry describing the achievable objective value if the given gene is deleted (i.e., `knocked out'). The required columns and the format and semantics of the entries are specified in~\cref{tab:genefields}.
 
 The gene deletion algorithm must be compatible with the single gene knockout procedure described in~\cref{sec:algos}.
 
@@ -321,7 +321,7 @@ Column & Format & Value \\
 \midrule
 \verb|model|
  & text
- & base name of the file, matching \verb|model.filename| in the metadata file
+ & base name of the file, matching \verb|model_filename| in the metadata file
  \\
 \verb|objective|
  & text
@@ -357,7 +357,7 @@ Column & Format & Value \\
 \midrule
 \verb|model|
  & text
- & base name of the file, matching \verb|model.filename| in the metadata file
+ & base name of the file, matching \verb|model_filename| in the metadata file
  \\
 \verb|objective|
  & text

@@ -97,6 +97,14 @@ Value & Importance & Failure semantics \\
  & informative
  & used for resolving reproducibility failures
  \\
+\verb|model_reproducibility_url|
+ & informative
+ & used for resolving reproducibility failures
+ \\
+\verb|frog_date|
+ & informative
+ & date of report generation
+ \\
 \verb|model_version|
  & consistent
  & compared models of different versions likely differ; consistency may be checked with respect to semantic versioning~\cite{semver}
@@ -119,7 +127,7 @@ Value & Importance & Failure semantics \\
 \label{sec:cmpdata}
 
 Entries in the tabular report files are compared in pairs of equal keys from both files, as listed in \cref{tab:cmpvals}.
-The entry field \texttt{model} is not compared across the reports but must be equal to the \texttt{model.filename} value in the metadata file of the corresponding report.
+The entry field \texttt{model} is not compared across the reports but must be equal to the \texttt{model\_filename} value in the metadata file of the corresponding report.
 
 Other fields are compared using the plain string or inexact numeric comparison semantic, following \cref{tab:cmpvals}.
 As the only exception, reference flux solutions must be compared to the range given by files, as described in \cref{sec:cmpreference}.
