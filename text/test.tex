@@ -47,8 +47,7 @@ Informative  & info    & info    & debug   & no message \\
 
 If not marked otherwise, FROG software must treat the numeric values as inexact and compare them only using approximate equality.
 \begin{itemize}
-\item The values are considered approximately equal if their absolute difference is within the \emph{absolute tolerance} ($T_\text{abs}$),
-\item the values are considered approximately equal if their relative difference is within the \emph{relative tolerance} ($T_\text{rel}$),
+\item The values are considered approximately equal if their difference is within the sum of an \emph{absolute tolerance} ($T_\text{abs}$) and a \emph{relative tolerance} ($T_\text{rel}$) scaled by the larger magnitude of the two values, as given by the formula below,
 \item otherwise, the values are considered non-equal.
 \end{itemize}
 
