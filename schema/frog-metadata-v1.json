@@ -7,7 +7,8 @@
   "properties": {
     "frog_version": {
       "type": "string",
-      "description": "version of the FROG standard"
+      "description": "version of the FROG standard",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
     },
     "model_filename": {
       "type": "string",
@@ -15,11 +16,13 @@
     },
     "model_md5": {
       "type": "string",
-      "description": "hex-encoded MD5 hash of the model file"
+      "description": "hex-encoded MD5 hash of the model file",
+      "pattern": "^[0-9a-fA-F]{32}$"
     },
     "model_sha256": {
       "type": "string",
-      "description": "hex-encoded SHA256 hash of the model file"
+      "description": "hex-encoded SHA256 hash of the model file",
+      "pattern": "^[0-9a-fA-F]{64}$"
     },
     "model_file_url": {
       "type": "string",
@@ -77,7 +80,14 @@
         "solver"
       ]
     },
-    "additionalProperties": false
+    "frog_date": {
+      "type": "string",
+      "description": "date of creating the FROG report in ISO-8601 (e.g. 2023-02-23)"
+    },
+    "model_reproducibility_url": {
+      "type": "string",
+      "description": "URL to documentation that might be required for reproducing results obtained with the model"
+    }
   },
   "additionalProperties": false,
   "required": [
