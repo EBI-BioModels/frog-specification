@@ -46,15 +46,12 @@ Informative  & info    & info    & debug   & no message \\
 \label{sec:inexact}
 
 If not marked otherwise, FROG software must treat the numeric values as inexact and compare them only using approximate equality.
-\begin{itemize}
-\item The values are considered approximately equal if their difference is within the sum of an \emph{absolute tolerance} ($T_\text{abs}$) and a \emph{relative tolerance} ($T_\text{rel}$) scaled by the larger magnitude of the two values, as given by the formula below,
-\item otherwise, the values are considered non-equal.
-\end{itemize}
 
-For values $a, b$, the approximate equality may be mathematically evaluated as follows:
-$$|a-b|<T_{\text{abs}} + T_{\text{rel}}\cdot \max\left\{|a|, |b|\right\}$$
+The values $a, b$ are considered \emph{approximately equal} if their absolute difference $|a-b|$ is within the sum of an \emph{absolute tolerance} ($T_{\text{abs}}$) and a \emph{relative tolerance} ($T_{\text{rel}}$) scaled by the larger magnitude of the two values, as given by the formula below:
+$$ |a - b| \leq T_{\text{abs}} + T_{\text{rel}} \cdot \max\left\{|a|, |b|\right\} $$
+Otherwise, the values are considered non-equal.
 
-FROG software should use default tolerance values close to $T_\text{abs}=10^{-6}$, $T_\text{rel}=10^{-4}$.
+FROG software should use default tolerance values close to $T_{\text{abs}}=10^{-6}$, $T_{\text{rel}}=10^{-4}$.
 
 \section{Metadata comparison}
 
