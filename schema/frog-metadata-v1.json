@@ -82,11 +82,11 @@
     },
     "frog_date": {
       "type": "string",
-      "description": "date of creating the FROG report, preferably ISO-8601 (e.g. 2023-02-23)"
+      "description": "date of creating the FROG report in ISO-8601 (e.g. 2023-02-23)"
     },
     "model_reproducibility_url": {
       "type": "string",
-      "description": "URL with closer information on how to reproduce results obtained with the model"
+      "description": "URL to documentation that might be required for reproducing results obtained with the model"
     }
   },
   "additionalProperties": false,
